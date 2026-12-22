@@ -1,43 +1,53 @@
 # Kishu Jain — Digital Resume
 
-A responsive single-page portfolio/resume built with HTML, CSS and vanilla JavaScript. No build step or package installation required.
+A responsive, single-page portfolio showcasing my professional experience, technical skills, education, and projects. Built with HTML, CSS, and vanilla JavaScript and hosted on GitHub Pages.
 
-## Preview locally
+[Visit the live portfolio](https://kiissshhhh.github.io/kishu-jain-portfolio/) · [View my one-page CV](https://kiissshhhh.github.io/kishu-jain-portfolio/KishuJain_Resume.pdf)
 
-1. Download and extract the project folder.
-2. Open `index.html` in a browser (or use VS Code Live Server).
+## About me
 
-## Personalize before publishing
+I'm an Associate Software Engineer at Accenture with an interest in software development, automation, cloud technologies, and AI. This portfolio brings together my experience and selected projects in one place.
 
-- The current profile visual is a blue `KJ` initials monogram. To add a photograph later, place it at `assets/profile.jpg` and update the image `src` in `index.html` to `assets/profile.jpg`.
-- GitHub: `https://github.com/Kiissshhhh`
-- LinkedIn: `https://www.linkedin.com/in/kishu-jain/`
-- Project cards link directly to your public repositories:
-  - Sign Language Detection Model: https://github.com/Kiissshhhh/Sign-Language-Detection-Model
-  - CI-CD: https://github.com/Kiissshhhh/Ci-CD
-  - Medical Insurance Cost Prediction Model: https://github.com/Kiissshhhh/Medical-Insurance-Cost-Prediction-Model
-- Verify the experience dates, role details, education details and skill list.
-- Update the page title and description if desired.
+## Features
 
-## One-page résumé PDF
+- Responsive layout for desktop and mobile
+- Light and dark themes
+- Professional experience, education, and technical skills
+- Featured projects with links to their GitHub repositories
+- One-page CV available to view or download
+- GitHub and LinkedIn profile links
 
-The homepage includes two direct links to the PDF stored in the repository root: **View one-page CV** opens `KishuJain_Resume.pdf` in a new browser tab, and **Download PDF** downloads the same file. Keep the filename and capitalization exactly as shown so the links continue to work on GitHub Pages.
+## Tech stack
 
-## Publish with GitHub Pages
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- GitHub Pages
 
-1. Create a new public GitHub repository, for example `kishu-jain-portfolio`.
-2. Upload the contents of this folder (make sure `index.html` is at the repository root).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for the Pages deployment and open the URL shown in Settings → Pages.
+## Run locally
 
-The site is static, so GitHub Pages can host it directly.
+Clone the repository:
 
-## Personalization applied
+```bash
+git clone https://github.com/Kiissshhhh/kishu-jain-portfolio.git
+cd kishu-jain-portfolio
+```
 
-- Blue accent palette (`#4267e8`).
-- KJ initials monogram instead of a profile photograph.
-- Updated GitHub and LinkedIn profile links throughout the page.
-- Added direct links to all three featured GitHub repositories and aligned project summaries with their public repository descriptions.
-- Removed the unconfirmed job-availability statement.
+Open `index.html` in your browser. No package installation or build step is required.
+
+## Update the portfolio
+
+- Edit `index.html` to update the content and links.
+- Edit `styles.css` to change the layout and appearance.
+- Edit `script.js` to change interactive behavior.
+- Add images and other visual resources to `assets/`.
+- Replace `KishuJain_Resume.pdf` with an updated CV, keeping the same filename so the existing links continue to work.
+
+## Deployment
+
+GitHub Pages publishes the site from the root of the `main` branch. Commit changes to `main` to trigger a new deployment.
+
+## Connect
+
+- [GitHub](https://github.com/Kiissshhhh)
+- [LinkedIn](https://www.linkedin.com/in/kishu-jain/)
