@@ -2,7 +2,7 @@
 
 A responsive, single-page portfolio showcasing my professional experience, technical skills, education, and projects. Built with HTML, CSS, and vanilla JavaScript and hosted on GitHub Pages.
 
-[Visit the live portfolio](https://kiissshhhh.github.io/kishu-jain-portfolio/) · [View my one-page CV](https://github.com/Kiissshhhh/kishu-jain-portfolio/KishuJain_Resume.pdf)
+[Visit the live portfolio](https://kiissshhhh.github.io/kishu-jain-portfolio/) · [View my one-page CV]([View my one-page CV](https://kiissshhhh.github.io/kishu-jain-portfolio/KishuJain_Resume.pdf)
 
 ## About me
 
